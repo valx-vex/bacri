@@ -88,4 +88,4 @@ him, and nobody close to him has had a say in this.
 
 ## License
 
-Not chosen yet. Until it is, all rights reserved.
+[MIT](LICENSE). It says there is no warranty of any kind. I have nothing to add.
