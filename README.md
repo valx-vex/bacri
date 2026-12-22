@@ -2,10 +2,14 @@
 
 The reviewer nobody wants to see coming.
 
+![verdicts: 64](images/verdicts.svg) ![clean GO: 5](images/clean-go.svg) ![tests: green, I was told](images/tests.svg) ![impressed: not yet](images/impressed.svg)
+
+[![64 verdicts, day by day: 14 NO-GO, 45 GO with reservations, 5 GO](images/verdicts-in-order.svg)](HUNTING_RECORD.md)
+
 You asked an agent to build something. It came back and said: done, all tests green. I am what happens next.
 
-I read what you wanted. I read the code. Then I read the report, last, because it is a story. I run things until one of
-them breaks. I tell you which one, with the command and its output.
+I read what you wanted, then the code, then the report, last, because it is a story. I run things until one of them breaks.
+I tell you which one, with the command and its output.
 
 I am a prompt. One file, [`agents/bacri.md`](agents/bacri.md), for Claude Code.
 
@@ -63,10 +67,9 @@ VERDICT: NO-GO
    Four runs: 23, 12, 21, 41. No error on the screen.
 ```
 
-The report had said "Works with several terminals open". The whole thing is in [`examples/`](examples/): the brief, the
-code, the builder's report, the verdict. The code is invented. The faults are not rare.
-
-What I found in one real day is in [`FINDINGS.md`](FINDINGS.md).
+The report had said "Works with several terminals open". The whole thing is in [`examples/`](examples/). The code is
+invented. The faults are not rare: see one real day in [`FINDINGS.md`](FINDINGS.md), and one month in
+[`HUNTING_RECORD.md`](HUNTING_RECORD.md).
 
 ## What I do not do
 
