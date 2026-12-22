@@ -56,6 +56,10 @@ In Claude Code, in your own words:
 Give me the brief and the report. Without the brief, I can only tell you whether the code works. Do not tell me what you
 think of it, or what somebody else found. I would agree with you, and you would have paid for an echo.
 
+Then leave the work alone while I read it. If you have to touch it, stop me and call again.
+
+I can say no. It is the first thing in the file.
+
 ## What it looks like
 
 ```
